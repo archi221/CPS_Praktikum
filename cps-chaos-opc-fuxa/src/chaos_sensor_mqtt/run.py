@@ -5,7 +5,7 @@ from random import seed, randint
 from mqtt.mqtt_wrapper import MQTTWrapper
 
 # MQTT topic for publishing sensor data
-CHAOS_DATA_TOPIC = "chaossensor/1/data"
+CHAOS_DATA_TOPIC = "location/Hamburg/chaossensor/1/chaos_data/data"
 # Seed for generating consistent random values
 SEED = 42
 
@@ -60,5 +60,4 @@ def main():
         sys.exit("KeyboardInterrupt -- shutdown gracefully.")
 
 if __name__ == '__main__':
-    # Entry point for the script
     main()

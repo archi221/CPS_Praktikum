@@ -250,3 +250,581 @@
 2026-03-11T10:33:23.325Z [error] 'ns=2;s=Setpoint' _startMonitor Error: expecting a valid session here
 2026-03-11T10:33:23.326Z [error] 'ns=2;s=ActualTemp' _startMonitor Error: expecting a valid session here
 2026-03-11T10:35:56.322Z [error] 'OPCUA' session keepalive failure!
+2026-04-19T13:58:26.547Z [error] 'OPCUA' connection lost!
+2026-04-19T13:58:27.517Z [error] 'ns=2;s=Setpoint' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:27.517Z [error] 'ns=2;s=ActualTemp' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:28.515Z [error] 'ns=2;s=Setpoint' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:28.516Z [error] 'ns=2;s=ActualTemp' _startMonitor Error: expecting a valid session here
+2026-04-21T16:37:42.850Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:42.851Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:37:43.733Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:43.986Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:37:47.040Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:47.040Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:47.041Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:37:47.272Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:47.272Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:37:52.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:52.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:52.283Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:52.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:37:53.986Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:37:55.578Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:55.578Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:55.579Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:37:57.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:57.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:38:02.281Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:02.281Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:03.987Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:03.989Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:03.989Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:03.990Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:07.266Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:07.267Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:38:12.289Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:12.290Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:13.989Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:38:15.584Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:15.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:15.585Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:38:17.266Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:17.266Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:38:22.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:22.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:23.990Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:38:25.574Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:25.574Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:25.574Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:27.277Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:27.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:32.281Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:32.281Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:33.990Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:35.575Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:35.575Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:35.575Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:38:37.278Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:37.278Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:42.287Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:38:43.992Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:38:45.598Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:45.599Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:45.600Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:38:47.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:47.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:52.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:53.994Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:53.994Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:53.995Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:53.995Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:57.291Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:57.292Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:39:02.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:02.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:03.995Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:05.620Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:05.620Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:05.620Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:07.291Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:07.291Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:39:12.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:12.296Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:39:13.996Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:39:15.592Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:15.592Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:15.593Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:39:17.285Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:17.285Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:39:22.284Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:22.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:23.999Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:39:25.583Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:25.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:25.584Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:27.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:27.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:32.284Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:32.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:39:32.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:33.998Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:35.597Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:35.597Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:35.597Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:39:37.274Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:37.274Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:39:42.280Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:42.280Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:39:42.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.297Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:43.999Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:39:44.000Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:39:44.000Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:39:44.001Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:39:47.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:47.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:39:52.286Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:52.287Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:54.001Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:55.622Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:55.622Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:55.622Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:57.297Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:57.297Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:40:02.305Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:02.306Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:04.002Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:05.611Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:05.612Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:05.612Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:07.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:07.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:40:12.309Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:12.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:14.004Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:40:15.602Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:15.602Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:15.602Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:40:17.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:17.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:40:22.294Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:22.294Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:24.004Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:40:25.584Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:25.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:25.585Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:27.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:27.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:32.316Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:32.318Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:40:34.005Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:40:37.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:37.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:40:42.310Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:42.312Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:40:44.006Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:40:45.603Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:45.603Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:45.604Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:40:47.293Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:47.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:40:52.307Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:52.307Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:54.008Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:55.611Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:55.611Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:55.611Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:57.312Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:57.312Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.310Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:02.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:41:04.008Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:41:05.616Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:05.617Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:05.617Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:41:07.308Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:07.308Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:41:12.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:12.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:14.011Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:41:15.618Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:15.619Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:15.619Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:41:17.311Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:17.311Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:41:22.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:22.308Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:41:24.012Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:41:27.313Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:27.313Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:32.321Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:41:34.013Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:41:35.624Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:35.624Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:35.624Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:41:37.318Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:37.318Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:41:42.310Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:42.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:44.014Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:41:45.645Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:45.645Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:45.645Z [error] 'OPCUA' connect error! undefined (4)

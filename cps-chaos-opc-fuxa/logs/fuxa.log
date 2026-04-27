@@ -1104,3 +1104,1161 @@
 2026-03-17T11:30:58.257Z [info] alarms.alarmstorage-init-successful!
 2026-03-17T11:31:03.568Z [info] socket.io client connected 54c1WeGLr6udfhS5AAAB
 2026-03-17T11:31:09.552Z [info] socket.io client connected -TBrS9hmEX_R1t9mAAAE
+2026-04-19T11:27:54.629Z [info] FUXA V.1.2.8-2638
+2026-04-19T11:27:54.635Z [info] daqstorage: init successful!
+2026-04-19T11:27:54.835Z [info] api: init successful!
+2026-04-19T11:27:54.884Z [info] plugin-installed ads-client 2.1.0
+2026-04-19T11:27:54.884Z [info] plugin-installed node-opcua 2.149.0
+2026-04-19T11:27:54.884Z [info] plugin-installed modbus-serial 8.0.19
+2026-04-19T11:27:54.885Z [info] plugin-installed node-bacnet 0.2.4
+2026-04-19T11:27:54.885Z [info] plugin-installed odbc 2.4.9
+2026-04-19T11:27:54.885Z [info] plugin-installed node-red 4.1.1
+2026-04-19T11:27:54.885Z [info] runtime init plugins successful!
+2026-04-19T11:27:54.886Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-04-19T11:27:54.887Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-04-19T11:27:54.887Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-04-19T11:27:54.888Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-04-19T11:27:54.893Z [info] currentstorage init successful!
+2026-04-19T11:27:54.893Z [info] apikeys.apiKeysStorage-init successful!
+2026-04-19T11:27:54.894Z [info] runtime init apiKeys successful!
+2026-04-19T11:27:54.896Z [info] runtime init scheduler services successful!
+2026-04-19T11:27:54.897Z [info] users.usrstorage-init successful!
+2026-04-19T11:27:54.897Z [info] runtime init users successful!
+2026-04-19T11:27:54.907Z [info] project.prjstorage-init-successful!
+2026-04-19T11:27:54.907Z [info] runtime init project successful!
+2026-04-19T11:27:54.908Z [info] FUXA init in  340ms.
+2026-04-19T11:27:54.959Z [info] daqstorage reset!
+2026-04-19T11:27:54.960Z [info] 'FUXA Server' data loaded (2)
+2026-04-19T11:27:54.960Z [info] 'FUXA Server' created
+2026-04-19T11:27:55.863Z [info] 'OPCUA' data loaded (2)
+2026-04-19T11:27:55.863Z [info] 'OPCUA' created
+2026-04-19T11:27:55.867Z [info] 'MQTT' data loaded (3)
+2026-04-19T11:27:55.867Z [info] 'MQTT' created
+2026-04-19T11:27:55.872Z [info] 'FUXA Server' start
+2026-04-19T11:27:55.873Z [info] 'OPCUA' start
+2026-04-19T11:27:55.873Z [info] 'MQTT' start
+2026-04-19T11:27:55.873Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T11:27:55.873Z [info] alarms check start
+2026-04-19T11:27:55.873Z [info] notificator check start
+2026-04-19T11:27:55.874Z [info] scripts.start-checkstatus
+2026-04-19T11:27:55.874Z [info] jobs check start
+2026-04-19T11:27:55.876Z [info] FUXA started!
+2026-04-19T11:27:56.191Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419132754.db' database
+2026-04-19T11:27:56.191Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260317123056.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419132755.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419132755.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260317123057.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260317123057.db' database
+2026-04-19T11:27:56.192Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T11:27:56.202Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260317123056.db'
+2026-04-19T11:27:56.233Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T11:27:56.233Z [info] 'FUXA Server' restored 0/0 values
+2026-04-19T11:27:56.255Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260317123057.db'
+2026-04-19T11:27:56.257Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T11:27:56.258Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260317123057.db'
+2026-04-19T11:27:56.259Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T11:27:56.264Z [info] 'MQTT' connected!
+2026-04-19T11:27:56.390Z [info] daqstorage.load-map successful! '0'
+2026-04-19T11:27:56.438Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T11:27:56.505Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-19T11:27:56.572Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260317123056.db' database deleted!
+2026-04-19T11:27:56.655Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260317123057.db' database deleted!
+2026-04-19T11:27:56.657Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260317123057.db' database deleted!
+2026-04-19T11:27:56.657Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419132754.db' database
+2026-04-19T11:27:56.657Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419132755.db' database
+2026-04-19T11:27:56.658Z [info] 'MQTT' restored 0/0 values
+2026-04-19T11:27:56.677Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419132755.db' database
+2026-04-19T11:27:57.444Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-19T11:27:57.452Z [info] alarms.alarmstorage-init-successful!
+2026-04-19T11:27:57.607Z [info] [Node-RED] Started at /nodered
+2026-04-19T11:27:57.608Z [info] WebServer is running http://127.0.0.1:1881/
+2026-04-19T11:27:57.675Z [info] 'OPCUA' connection
+2026-04-19T11:27:57.681Z [info] 'OPCUA' connected!
+2026-04-19T11:27:57.686Z [info] 'OPCUA' subscription created!
+2026-04-19T11:27:57.688Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T11:29:06.573Z [info] socket.io client connected wb7YmZAk2XA0SN1OAAAC
+2026-04-19T11:46:33.045Z [info] socket.io client connected TpMzsNcgdwlwsbyRAAAF
+2026-04-19T13:43:44.325Z [info] socket.io client connected w7I5uibx2EjW0ph-AAAI
+2026-04-19T13:48:13.053Z [info] 'MQTT' stop
+2026-04-19T13:48:13.056Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:48:13.057Z [info] 'MQTT' exist
+2026-04-19T13:48:13.057Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:48:13.058Z [info] 'MQTT' start
+2026-04-19T13:48:13.059Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:48:13.077Z [info] 'MQTT' connected!
+2026-04-19T13:48:13.084Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:48:28.601Z [info] project.prjstorage.set-project successfull!
+2026-04-19T13:48:28.602Z [info] 'FUXA Server' stop
+2026-04-19T13:48:28.602Z [info] 'OPCUA' stop
+2026-04-19T13:48:28.604Z [info] 'MQTT' stop
+2026-04-19T13:48:28.605Z [info] alarms.stop-checkstatus!
+2026-04-19T13:48:28.605Z [info] notificator.stop-checkstatus!
+2026-04-19T13:48:28.605Z [info] scripts.stop-checkstatus!
+2026-04-19T13:48:28.605Z [info] jobs.stop-checkstatus!
+2026-04-19T13:48:28.607Z [info] runtime.update-project: stopped!
+2026-04-19T13:48:28.608Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:48:28.616Z [warn] 'OPCUA' Warning => Session closed
+2026-04-19T13:48:28.638Z [info] daqstorage.closed successful! '0'
+2026-04-19T13:48:28.638Z [info] daqstorage.closed successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T13:48:28.638Z [info] daqstorage.closed successful! 'd_72b849b1-6888467b'
+2026-04-19T13:48:28.638Z [info] daqstorage reset!
+2026-04-19T13:48:28.639Z [info] 'FUXA Server' data loaded (2)
+2026-04-19T13:48:28.639Z [info] 'FUXA Server' created
+2026-04-19T13:48:28.647Z [info] 'OPCUA' data loaded (2)
+2026-04-19T13:48:28.647Z [info] 'OPCUA' created
+2026-04-19T13:48:28.651Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:48:28.651Z [info] 'MQTT' created
+2026-04-19T13:48:28.656Z [info] 'FUXA Server' start
+2026-04-19T13:48:28.656Z [info] 'OPCUA' start
+2026-04-19T13:48:28.657Z [info] 'MQTT' start
+2026-04-19T13:48:28.657Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:48:28.657Z [info] alarms check start
+2026-04-19T13:48:28.657Z [info] notificator check start
+2026-04-19T13:48:28.657Z [info] scripts.start-checkstatus
+2026-04-19T13:48:28.657Z [info] jobs check start
+2026-04-19T13:48:28.657Z [info] runtime.update-project: restart!
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419132754.db' database
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419154828.db' database
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419132755.db' database
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419154828.db' database
+2026-04-19T13:48:28.658Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T13:48:28.659Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419132755.db' database
+2026-04-19T13:48:28.663Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419154828.db' database
+2026-04-19T13:48:28.664Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T13:48:28.672Z [info] 'FUXA Server' restored 0/0 values
+2026-04-19T13:48:28.676Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419132754.db'
+2026-04-19T13:48:28.676Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419132755.db'
+2026-04-19T13:48:28.677Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T13:48:28.679Z [info] 'MQTT' connected!
+2026-04-19T13:48:28.685Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T13:48:28.686Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419132755.db'
+2026-04-19T13:48:28.688Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T13:48:28.740Z [info] daqstorage.load-map successful! '0'
+2026-04-19T13:48:28.744Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419132754.db' database deleted!
+2026-04-19T13:48:28.745Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:48:28.747Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T13:48:28.751Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419132755.db' database deleted!
+2026-04-19T13:48:28.785Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-19T13:48:28.827Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419132755.db' database deleted!
+2026-04-19T13:48:28.835Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419154828.db' database
+2026-04-19T13:48:28.882Z [info] 'OPCUA' connection
+2026-04-19T13:48:28.897Z [info] 'OPCUA' connected!
+2026-04-19T13:48:28.903Z [info] 'OPCUA' subscription created!
+2026-04-19T13:48:28.904Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419154828.db' database
+2026-04-19T13:48:28.904Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T13:48:28.944Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419154828.db' database
+2026-04-19T13:48:29.671Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-19T13:48:29.677Z [info] alarms.alarmstorage-init-successful!
+2026-04-19T13:49:42.499Z [info] 'MQTT' stop
+2026-04-19T13:49:42.500Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:49:42.500Z [info] 'MQTT' exist
+2026-04-19T13:49:42.500Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:49:42.501Z [info] 'MQTT' start
+2026-04-19T13:49:42.501Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:49:42.505Z [info] 'MQTT' connected!
+2026-04-19T13:49:42.507Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:49:55.131Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:50:02.501Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:50:02.505Z [info] 'MQTT' connected!
+2026-04-19T13:50:02.508Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:51:00.389Z [info] socket.io client connected e7h3zE1URcJeJTaCAAAL
+2026-04-19T13:54:27.012Z [info] 'MQTT' stop
+2026-04-19T13:54:27.013Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:54:27.014Z [info] 'MQTT' exist
+2026-04-19T13:54:27.014Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:54:27.014Z [info] 'MQTT' start
+2026-04-19T13:54:27.014Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:54:27.021Z [info] 'MQTT' connected!
+2026-04-19T13:54:27.026Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:54:34.101Z [info] project.prjstorage.set-project successfull!
+2026-04-19T13:54:34.101Z [info] 'FUXA Server' stop
+2026-04-19T13:54:34.101Z [info] 'OPCUA' stop
+2026-04-19T13:54:34.102Z [info] 'MQTT' stop
+2026-04-19T13:54:34.102Z [info] alarms.stop-checkstatus!
+2026-04-19T13:54:34.102Z [info] notificator.stop-checkstatus!
+2026-04-19T13:54:34.102Z [info] scripts.stop-checkstatus!
+2026-04-19T13:54:34.102Z [info] jobs.stop-checkstatus!
+2026-04-19T13:54:34.102Z [info] runtime.update-project: stopped!
+2026-04-19T13:54:34.103Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:54:34.103Z [warn] 'OPCUA' Warning => Session closed
+2026-04-19T13:54:34.119Z [info] daqstorage.closed successful! '0'
+2026-04-19T13:54:34.119Z [info] daqstorage.closed successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T13:54:34.120Z [info] daqstorage.closed successful! 'd_72b849b1-6888467b'
+2026-04-19T13:54:34.120Z [info] daqstorage reset!
+2026-04-19T13:54:34.120Z [info] 'FUXA Server' data loaded (2)
+2026-04-19T13:54:34.120Z [info] 'FUXA Server' created
+2026-04-19T13:54:34.125Z [info] 'OPCUA' data loaded (2)
+2026-04-19T13:54:34.125Z [info] 'OPCUA' created
+2026-04-19T13:54:34.130Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:54:34.130Z [info] 'MQTT' created
+2026-04-19T13:54:34.137Z [info] 'FUXA Server' start
+2026-04-19T13:54:34.137Z [info] 'OPCUA' start
+2026-04-19T13:54:34.137Z [info] 'MQTT' start
+2026-04-19T13:54:34.137Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:54:34.137Z [info] alarms check start
+2026-04-19T13:54:34.137Z [info] notificator check start
+2026-04-19T13:54:34.137Z [info] scripts.start-checkstatus
+2026-04-19T13:54:34.137Z [info] jobs check start
+2026-04-19T13:54:34.138Z [info] runtime.update-project: restart!
+2026-04-19T13:54:34.138Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419154828.db' database
+2026-04-19T13:54:34.138Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419155434.db' database
+2026-04-19T13:54:34.139Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T13:54:34.139Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419154828.db' database
+2026-04-19T13:54:34.139Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419155434.db' database
+2026-04-19T13:54:34.139Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T13:54:34.142Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419154828.db' database
+2026-04-19T13:54:34.143Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419155434.db' database
+2026-04-19T13:54:34.143Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T13:54:34.149Z [info] 'FUXA Server' restored 0/0 values
+2026-04-19T13:54:34.149Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419154828.db'
+2026-04-19T13:54:34.153Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T13:54:34.153Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419154828.db'
+2026-04-19T13:54:34.154Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T13:54:34.155Z [info] 'MQTT' connected!
+2026-04-19T13:54:34.156Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419154828.db'
+2026-04-19T13:54:34.235Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T13:54:34.289Z [info] daqstorage.load-map successful! '0'
+2026-04-19T13:54:34.319Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419154828.db' database deleted!
+2026-04-19T13:54:34.435Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T13:54:34.436Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419155434.db' database
+2026-04-19T13:54:34.437Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:54:34.438Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-19T13:54:34.440Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419154828.db' database deleted!
+2026-04-19T13:54:34.443Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419154828.db' database deleted!
+2026-04-19T13:54:34.469Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419155434.db' database
+2026-04-19T13:54:34.475Z [info] 'OPCUA' connection
+2026-04-19T13:54:34.478Z [info] 'OPCUA' connected!
+2026-04-19T13:54:34.481Z [info] 'OPCUA' subscription created!
+2026-04-19T13:54:34.482Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T13:54:34.531Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419155434.db' database
+2026-04-19T13:54:35.143Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-19T13:54:35.151Z [info] alarms.alarmstorage-init-successful!
+2026-04-19T13:56:50.847Z [info] 'MQTT' stop
+2026-04-19T13:56:50.848Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:56:50.848Z [info] 'MQTT' exist
+2026-04-19T13:56:50.848Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:56:50.849Z [info] 'MQTT' start
+2026-04-19T13:56:50.849Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:56:50.853Z [info] 'MQTT' connected!
+2026-04-19T13:56:50.856Z [info] 'MQTT' restored 0/0 values
+2026-04-19T13:58:26.547Z [error] 'OPCUA' connection lost!
+2026-04-19T13:58:26.547Z [warn] 'OPCUA' Warning => Session closed
+2026-04-19T13:58:27.517Z [error] 'ns=2;s=Setpoint' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:27.517Z [error] 'ns=2;s=ActualTemp' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:28.515Z [error] 'ns=2;s=Setpoint' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:28.516Z [error] 'ns=2;s=ActualTemp' _startMonitor Error: expecting a valid session here
+2026-04-19T13:58:34.158Z [info] 'OPCUA' connection
+2026-04-19T13:58:34.161Z [info] 'OPCUA' connected!
+2026-04-19T13:58:34.164Z [info] 'OPCUA' subscription created!
+2026-04-19T13:58:34.164Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T13:59:41.331Z [info] 'MQTT' stop
+2026-04-19T13:59:41.332Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T13:59:41.332Z [info] 'MQTT' exist
+2026-04-19T13:59:41.332Z [info] 'MQTT' data loaded (3)
+2026-04-19T13:59:41.333Z [info] 'MQTT' start
+2026-04-19T13:59:41.333Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T13:59:41.337Z [info] 'MQTT' connected!
+2026-04-19T13:59:41.340Z [info] 'MQTT' restored 0/0 values
+2026-04-19T14:00:02.419Z [info] 'MQTT' stop
+2026-04-19T14:00:02.420Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T14:00:02.420Z [info] 'MQTT' exist
+2026-04-19T14:00:02.420Z [info] 'MQTT' data loaded (2)
+2026-04-19T14:00:02.420Z [info] 'MQTT' start
+2026-04-19T14:00:02.420Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T14:00:02.424Z [info] 'MQTT' connected!
+2026-04-19T14:00:02.427Z [info] 'MQTT' restored 0/0 values
+2026-04-19T14:00:23.637Z [info] 'MQTT' stop
+2026-04-19T14:00:23.638Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T14:00:23.639Z [info] 'MQTT' exist
+2026-04-19T14:00:23.639Z [info] 'MQTT' data loaded (3)
+2026-04-19T14:00:23.639Z [info] 'MQTT' start
+2026-04-19T14:00:23.639Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T14:00:23.643Z [info] 'MQTT' connected!
+2026-04-19T14:00:23.646Z [info] 'MQTT' restored 0/0 values
+2026-04-19T14:00:35.643Z [info] project.prjstorage.set-project successfull!
+2026-04-19T14:00:35.643Z [info] 'FUXA Server' stop
+2026-04-19T14:00:35.643Z [info] 'OPCUA' stop
+2026-04-19T14:00:35.644Z [info] 'MQTT' stop
+2026-04-19T14:00:35.644Z [info] alarms.stop-checkstatus!
+2026-04-19T14:00:35.644Z [info] notificator.stop-checkstatus!
+2026-04-19T14:00:35.644Z [info] scripts.stop-checkstatus!
+2026-04-19T14:00:35.644Z [info] jobs.stop-checkstatus!
+2026-04-19T14:00:35.644Z [info] runtime.update-project: stopped!
+2026-04-19T14:00:35.644Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-19T14:00:35.645Z [warn] 'OPCUA' Warning => Session closed
+2026-04-19T14:00:35.661Z [info] daqstorage.closed successful! '0'
+2026-04-19T14:00:35.662Z [info] daqstorage.closed successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T14:00:35.662Z [info] daqstorage.closed successful! 'd_72b849b1-6888467b'
+2026-04-19T14:00:35.662Z [info] daqstorage reset!
+2026-04-19T14:00:35.662Z [info] 'FUXA Server' data loaded (2)
+2026-04-19T14:00:35.662Z [info] 'FUXA Server' created
+2026-04-19T14:00:35.666Z [info] 'OPCUA' data loaded (2)
+2026-04-19T14:00:35.667Z [info] 'OPCUA' created
+2026-04-19T14:00:35.672Z [info] 'MQTT' data loaded (3)
+2026-04-19T14:00:35.672Z [info] 'MQTT' created
+2026-04-19T14:00:35.677Z [info] 'FUXA Server' start
+2026-04-19T14:00:35.677Z [info] 'OPCUA' start
+2026-04-19T14:00:35.677Z [info] 'MQTT' start
+2026-04-19T14:00:35.677Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T14:00:35.677Z [info] alarms check start
+2026-04-19T14:00:35.677Z [info] notificator check start
+2026-04-19T14:00:35.677Z [info] scripts.start-checkstatus
+2026-04-19T14:00:35.677Z [info] jobs check start
+2026-04-19T14:00:35.677Z [info] runtime.update-project: restart!
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419155434.db' database
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419160035.db' database
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419155434.db' database
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419160035.db' database
+2026-04-19T14:00:35.678Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T14:00:35.681Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419155434.db' database
+2026-04-19T14:00:35.681Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419160035.db' database
+2026-04-19T14:00:35.682Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T14:00:35.705Z [info] 'FUXA Server' restored 0/0 values
+2026-04-19T14:00:35.705Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419155434.db'
+2026-04-19T14:00:35.706Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T14:00:35.707Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419155434.db'
+2026-04-19T14:00:35.708Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T14:00:35.709Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419155434.db'
+2026-04-19T14:00:35.709Z [info] 'MQTT' connected!
+2026-04-19T14:00:35.711Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T14:00:35.716Z [info] daqstorage.load-map successful! '0'
+2026-04-19T14:00:35.768Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419155434.db' database deleted!
+2026-04-19T14:00:35.786Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T14:00:35.854Z [info] 'MQTT' restored 0/0 values
+2026-04-19T14:00:35.856Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-19T14:00:35.858Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419155434.db' database deleted!
+2026-04-19T14:00:35.859Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419155434.db' database deleted!
+2026-04-19T14:00:35.872Z [info] 'OPCUA' connection
+2026-04-19T14:00:35.873Z [info] 'OPCUA' connected!
+2026-04-19T14:00:35.875Z [info] 'OPCUA' subscription created!
+2026-04-19T14:00:35.912Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419160035.db' database
+2026-04-19T14:00:35.912Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T14:00:35.920Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419160035.db' database
+2026-04-19T14:00:35.944Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419160035.db' database
+2026-04-19T14:00:36.681Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-19T14:00:36.686Z [info] alarms.alarmstorage-init-successful!
+2026-04-19T14:03:04.693Z [info] socket.io client connected nzqfql8ufAZ5LIeBAAAO
+2026-04-19T16:40:30.985Z [info] socket.io client connected fJrBooloQLhOFHvIAAAQ
+2026-04-19T18:29:31.889Z [info] socket.io client connected Mdr1ycipZ22JuGLeAAAS
+2026-04-19T18:34:00.750Z [info] socket.io client connected SCBruZ1NmB-EMp98AAAV
+2026-04-19T18:36:25.800Z [info] socket.io client connected qaZuTJqAJmRP5gokAAAY
+2026-04-19T18:37:01.936Z [info] socket.io client connected itussHZdts7W9-2yAAAb
+2026-04-19T18:38:51.981Z [info] FUXA V.1.2.8-2638
+2026-04-19T18:38:51.985Z [info] daqstorage: init successful!
+2026-04-19T18:38:52.290Z [info] api: init successful!
+2026-04-19T18:38:52.293Z [info] plugin-installed ads-client 2.1.0
+2026-04-19T18:38:52.293Z [info] plugin-installed node-opcua 2.149.0
+2026-04-19T18:38:52.293Z [info] plugin-installed modbus-serial 8.0.19
+2026-04-19T18:38:52.293Z [info] plugin-installed node-bacnet 0.2.4
+2026-04-19T18:38:52.293Z [info] plugin-installed odbc 2.4.9
+2026-04-19T18:38:52.293Z [info] plugin-installed node-red 4.1.1
+2026-04-19T18:38:52.293Z [info] runtime init plugins successful!
+2026-04-19T18:38:52.295Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-04-19T18:38:52.296Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-04-19T18:38:52.296Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-04-19T18:38:52.297Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-04-19T18:38:52.299Z [info] currentstorage init successful!
+2026-04-19T18:38:52.300Z [info] apikeys.apiKeysStorage-init successful!
+2026-04-19T18:38:52.300Z [info] runtime init apiKeys successful!
+2026-04-19T18:38:52.302Z [info] runtime init scheduler services successful!
+2026-04-19T18:38:52.303Z [info] users.usrstorage-init successful!
+2026-04-19T18:38:52.303Z [info] runtime init users successful!
+2026-04-19T18:38:52.315Z [info] project.prjstorage-init-successful!
+2026-04-19T18:38:52.315Z [info] runtime init project successful!
+2026-04-19T18:38:52.315Z [info] FUXA init in  370ms.
+2026-04-19T18:38:52.341Z [info] daqstorage reset!
+2026-04-19T18:38:52.342Z [info] 'FUXA Server' data loaded (2)
+2026-04-19T18:38:52.342Z [info] 'FUXA Server' created
+2026-04-19T18:38:53.715Z [info] 'OPCUA' data loaded (2)
+2026-04-19T18:38:53.715Z [info] 'OPCUA' created
+2026-04-19T18:38:53.719Z [info] 'MQTT' data loaded (3)
+2026-04-19T18:38:53.720Z [info] 'MQTT' created
+2026-04-19T18:38:53.725Z [info] 'FUXA Server' start
+2026-04-19T18:38:53.725Z [info] 'OPCUA' start
+2026-04-19T18:38:53.726Z [info] 'MQTT' start
+2026-04-19T18:38:53.726Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-19T18:38:53.726Z [info] alarms check start
+2026-04-19T18:38:53.726Z [info] notificator check start
+2026-04-19T18:38:53.727Z [info] scripts.start-checkstatus
+2026-04-19T18:38:53.727Z [info] jobs check start
+2026-04-19T18:38:53.729Z [info] FUXA started!
+2026-04-19T18:38:54.081Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419160035.db' database
+2026-04-19T18:38:54.081Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419203852.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419160035.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419203853.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419160035.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419203853.db' database
+2026-04-19T18:38:54.082Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T18:38:54.108Z [info] 'FUXA Server' restored 0/0 values
+2026-04-19T18:38:54.109Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419160035.db'
+2026-04-19T18:38:54.109Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-19T18:38:54.130Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-19T18:38:54.131Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419160035.db'
+2026-04-19T18:38:54.151Z [info] 'MQTT' connected!
+2026-04-19T18:38:54.207Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-19T18:38:54.237Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419160035.db'
+2026-04-19T18:38:54.283Z [info] daqstorage.load-map successful! '0'
+2026-04-19T18:38:54.285Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-19T18:38:54.305Z [info] 'MQTT' restored 0/0 values
+2026-04-19T18:38:54.305Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-19T18:38:54.340Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419160035.db' database deleted!
+2026-04-19T18:38:54.340Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419203852.db' database
+2026-04-19T18:38:54.341Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419203853.db' database
+2026-04-19T18:38:54.342Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419160035.db' database deleted!
+2026-04-19T18:38:54.349Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419160035.db' database deleted!
+2026-04-19T18:38:54.391Z [info] 'OPCUA' connection
+2026-04-19T18:38:54.393Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419203853.db' database
+2026-04-19T18:38:54.412Z [info] 'OPCUA' connected!
+2026-04-19T18:38:54.415Z [info] 'OPCUA' restored 0/0 values
+2026-04-19T18:38:54.431Z [info] 'OPCUA' subscription created!
+2026-04-19T18:38:54.741Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-19T18:38:55.123Z [info] alarms.alarmstorage-init-successful!
+2026-04-19T18:38:55.298Z [info] [Node-RED] Started at /nodered
+2026-04-19T18:38:55.300Z [info] WebServer is running http://127.0.0.1:1881/
+2026-04-19T18:38:59.178Z [info] socket.io client connected rOuggtr_A6h2cu81AAAC
+2026-04-19T23:09:09.297Z [info] daqstorage.checkRetention processed
+2026-04-21T16:37:36.842Z [info] FUXA V.1.2.8-2638
+2026-04-21T16:37:36.846Z [info] daqstorage: init successful!
+2026-04-21T16:37:37.125Z [info] api: init successful!
+2026-04-21T16:37:37.128Z [info] plugin-installed ads-client 2.1.0
+2026-04-21T16:37:37.129Z [info] plugin-installed node-opcua 2.149.0
+2026-04-21T16:37:37.129Z [info] plugin-installed modbus-serial 8.0.19
+2026-04-21T16:37:37.129Z [info] plugin-installed node-bacnet 0.2.4
+2026-04-21T16:37:37.129Z [info] plugin-installed odbc 2.4.9
+2026-04-21T16:37:37.129Z [info] plugin-installed node-red 4.1.1
+2026-04-21T16:37:37.129Z [info] runtime init plugins successful!
+2026-04-21T16:37:37.131Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-04-21T16:37:37.443Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-04-21T16:37:37.450Z [info] currentstorage init successful!
+2026-04-21T16:37:37.454Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-04-21T16:37:37.454Z [info] apikeys.apiKeysStorage-init successful!
+2026-04-21T16:37:37.455Z [info] runtime init apiKeys successful!
+2026-04-21T16:37:37.456Z [info] runtime init scheduler services successful!
+2026-04-21T16:37:37.461Z [info] users.usrstorage-init successful!
+2026-04-21T16:37:37.462Z [info] runtime init users successful!
+2026-04-21T16:37:37.462Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-04-21T16:37:37.480Z [info] project.prjstorage-init-successful!
+2026-04-21T16:37:37.480Z [info] runtime init project successful!
+2026-04-21T16:37:37.480Z [info] FUXA init in  1053ms.
+2026-04-21T16:37:37.516Z [info] daqstorage reset!
+2026-04-21T16:37:37.517Z [info] 'FUXA Server' data loaded (2)
+2026-04-21T16:37:37.518Z [info] 'FUXA Server' created
+2026-04-21T16:37:38.973Z [info] 'OPCUA' data loaded (2)
+2026-04-21T16:37:38.974Z [info] 'OPCUA' created
+2026-04-21T16:37:38.978Z [info] 'MQTT' data loaded (3)
+2026-04-21T16:37:38.978Z [info] 'MQTT' created
+2026-04-21T16:37:38.984Z [info] 'FUXA Server' start
+2026-04-21T16:37:38.985Z [info] 'OPCUA' start
+2026-04-21T16:37:38.985Z [info] 'MQTT' start
+2026-04-21T16:37:38.986Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:37:38.986Z [info] alarms check start
+2026-04-21T16:37:38.986Z [info] notificator check start
+2026-04-21T16:37:38.986Z [info] scripts.start-checkstatus
+2026-04-21T16:37:38.986Z [info] jobs check start
+2026-04-21T16:37:38.989Z [info] FUXA started!
+2026-04-21T16:37:39.381Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260421183737.db' database
+2026-04-21T16:37:39.382Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-21T16:37:39.382Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260419203852.db' database
+2026-04-21T16:37:39.382Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260421183738.db' database
+2026-04-21T16:37:39.382Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260421183738.db' database
+2026-04-21T16:37:39.382Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419203853.db' database
+2026-04-21T16:37:39.383Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419203853.db' database
+2026-04-21T16:37:39.383Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-21T16:37:39.383Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-21T16:37:39.391Z [info] 'FUXA Server' restored 0/0 values
+2026-04-21T16:37:39.499Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-04-21T16:37:39.500Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419203852.db'
+2026-04-21T16:37:39.519Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419203853.db'
+2026-04-21T16:37:39.558Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419203853.db'
+2026-04-21T16:37:39.559Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_c0a5e5eb-b3fb4afb.db' database
+2026-04-21T16:37:39.561Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_72b849b1-6888467b.db' database
+2026-04-21T16:37:40.327Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260421183737.db' database
+2026-04-21T16:37:40.330Z [info] daqstorage.load-map successful! '0'
+2026-04-21T16:37:40.335Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-04-21T16:37:40.372Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260421183738.db' database
+2026-04-21T16:37:40.401Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260421183738.db' database
+2026-04-21T16:37:40.409Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260419203852.db' database deleted!
+2026-04-21T16:37:40.409Z [info] alarms.alarmstorage-init-successful!
+2026-04-21T16:37:40.410Z [info] daqstorage.load-map successful! 'd_c0a5e5eb-b3fb4afb'
+2026-04-21T16:37:40.411Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_72b849b1-6888467b_20260419203853.db' database deleted!
+2026-04-21T16:37:40.412Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_c0a5e5eb-b3fb4afb_20260419203853.db' database deleted!
+2026-04-21T16:37:40.413Z [info] daqstorage.load-map successful! 'd_72b849b1-6888467b'
+2026-04-21T16:37:41.288Z [info] [Node-RED] Started at /nodered
+2026-04-21T16:37:41.290Z [info] WebServer is running http://127.0.0.1:1881/
+2026-04-21T16:37:42.850Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:42.851Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:37:42.851Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:37:43.733Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:43.986Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:37:43.986Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:37:47.040Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:47.040Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:47.041Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:37:47.272Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:47.272Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:37:47.272Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:37:48.986Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:37:52.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:52.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:37:52.283Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:52.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:37:52.284Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:37:53.986Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:37:53.986Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:37:55.578Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:55.578Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:37:55.579Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:37:57.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:37:57.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:37:57.277Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:37:58.987Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:02.281Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:02.281Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:02.282Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:02.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:03.987Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:03.989Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:03.989Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:03.990Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:03.990Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:07.266Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:07.267Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:38:07.267Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:08.990Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:12.289Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:12.290Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.290Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:12.291Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:13.989Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:38:13.990Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:15.584Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:15.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:15.585Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:38:17.266Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:17.266Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:38:17.266Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:18.990Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:22.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:22.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:38:22.277Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:22.278Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:23.990Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:38:23.990Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:25.574Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:25.574Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:25.574Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:27.277Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:27.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:27.278Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:28.991Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:32.281Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:32.281Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.282Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.283Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:32.283Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:33.990Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:33.991Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:35.575Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:35.575Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:35.575Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:38:37.278Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:37.278Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:38:37.278Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:38.991Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.285Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:42.286Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:42.287Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:38:42.287Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:43.992Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:38:43.992Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:45.598Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:45.599Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:38:45.600Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:38:47.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:47.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:38:47.293Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:48.993Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.303Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:38:52.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:52.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:38:52.305Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:53.994Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:38:53.994Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:53.995Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:38:53.995Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:38:53.995Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:38:57.291Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:38:57.292Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:38:57.292Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:38:58.995Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:02.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:02.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:02.293Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:02.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:03.995Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:03.995Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:05.620Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:05.620Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:05.620Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:07.291Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:07.291Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:39:07.291Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:08.995Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:12.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.294Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:12.295Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:12.296Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:39:12.296Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:13.996Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:39:13.997Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:15.592Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:15.592Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:15.593Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:39:17.285Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:17.285Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:39:17.286Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:18.998Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:22.284Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:22.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:39:22.284Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:22.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:23.999Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:39:23.999Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:25.583Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:25.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:25.584Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:27.276Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:27.277Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:27.277Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:29.000Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:32.284Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:32.284Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:39:32.284Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:32.299Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:32.300Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:33.998Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:33.999Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:35.597Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:35.597Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:35.597Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:39:37.274Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:37.274Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:39:37.275Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:38.999Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:42.280Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:42.280Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:39:42.280Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:42.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:42.297Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:43.999Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:39:44.000Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:39:44.000Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:39:44.001Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:39:44.001Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:47.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:47.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:39:47.288Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:49.002Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:52.286Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:52.287Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:39:52.287Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:52.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:39:54.001Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:39:54.002Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:39:55.622Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:55.622Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:39:55.622Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:39:57.297Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:39:57.297Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:39:57.298Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:39:59.002Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:02.305Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:02.306Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:02.307Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:04.002Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:04.002Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:05.611Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:05.612Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:05.612Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:07.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:07.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:40:07.288Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:09.003Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:12.309Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:12.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:40:12.310Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:12.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:14.004Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:40:14.004Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:15.602Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:15.602Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:15.602Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:40:17.292Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:17.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:40:17.293Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:19.004Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:22.294Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:22.294Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:40:22.294Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.295Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:22.296Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:24.004Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:40:24.005Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:25.584Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:25.584Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:25.585Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:27.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:27.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:27.306Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:29.006Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:32.316Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.317Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:32.318Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:32.318Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:40:32.319Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:34.005Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:40:34.006Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:40:34.006Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:37.288Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:37.288Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:40:37.288Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:39.006Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:42.310Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.311Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:42.312Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:42.312Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:40:42.312Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:44.006Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:40:44.006Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:45.603Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:45.603Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:45.604Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:40:47.293Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:47.293Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:40:47.293Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:49.008Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:52.307Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:52.307Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:40:52.308Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:52.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:40:54.008Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:40:54.008Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:40:55.611Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:55.611Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:40:55.611Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:40:57.312Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:40:57.312Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:40:57.313Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:40:59.008Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.309Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:02.310Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:02.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:41:02.310Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:04.008Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:41:04.008Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:05.616Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:05.617Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:05.617Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:41:07.308Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:07.308Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:41:07.308Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:09.009Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:12.304Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:12.305Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:41:12.305Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:12.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:14.011Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:41:14.011Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:15.618Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:15.619Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:15.619Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:41:17.311Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:17.311Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:41:17.311Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:19.011Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:22.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.306Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.307Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:22.308Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:22.308Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (4)
+2026-04-21T16:41:22.309Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:24.012Z [error] 'OPCUA' connect error! undefined (4)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (Secure Channel Closed)
+2026-04-21T16:41:24.013Z [error] 'OPCUA' connect error! undefined (0)
+2026-04-21T16:41:24.013Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:27.313Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:27.313Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (0)
+2026-04-21T16:41:27.313Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:29.013Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.319Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.320Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:32.321Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:32.321Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (1)
+2026-04-21T16:41:32.321Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:34.013Z [error] 'OPCUA' connect error! undefined (1)
+2026-04-21T16:41:34.013Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:35.624Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:35.624Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:35.624Z [error] 'OPCUA' connect error! undefined (2)
+2026-04-21T16:41:37.318Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:37.318Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (2)
+2026-04-21T16:41:37.318Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:39.014Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:42.310Z [error] 'MQTT' try to connect error! Error: getaddrinfo ENOTFOUND mqttbroker
+2026-04-21T16:41:42.310Z [error] 'MQTT' connect error! Error: getaddrinfo ENOTFOUND mqttbroker (3)
+2026-04-21T16:41:42.310Z [warn] 'MQTT' client close mqtt://mqttbroker:1883
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.326Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.327Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.328Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:42.329Z [error] 'OPCUA' retry to connect! 0
+2026-04-21T16:41:44.014Z [error] 'OPCUA' connect error! undefined (3)
+2026-04-21T16:41:44.014Z [info] 'MQTT' try to connect mqtt://mqttbroker:1883
+2026-04-21T16:41:45.645Z [error] 'OPCUA' connect failure! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:45.645Z [error] 'OPCUA' try to connect error! Error: The connection may have been rejected by server,
+Err = (getaddrinfo ENOTFOUND opcua_server)
+2026-04-21T16:41:45.645Z [error] 'OPCUA' connect error! undefined (4)
